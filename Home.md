@@ -1,12 +1,12 @@
-# ICP5
+# ICP6
 
-In Class Programming for Regression techniques and Data Analysis.
+In Class Programming for Clustering using KMeans and Dimension reduction using PCA.
 
 Marcus Wong Ken Ji
 
-2/19/2021
+2/26/2021
 
-Description of ICP: Learning and implementing regression techniques such as Linear and Multiple regression, plotting scatter graphs, analysing graph data, and determining any outliers.
+Description of ICP: Learning and implementing Clustering techniques using KMeans, elbow method, Dimension reduction using PCA, and determining if it affects the Silhouette score.
 
 # Question 1 Code.
 
