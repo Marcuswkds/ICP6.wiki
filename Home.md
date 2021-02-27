@@ -10,45 +10,52 @@ Description of ICP: Learning and implementing Clustering techniques using KMeans
 
 # Question 1 Code.
 
-![image](https://user-images.githubusercontent.com/72952948/108586094-e21b2480-7311-11eb-9b01-f9675a913151.png)
+![image](https://user-images.githubusercontent.com/72952948/109375949-94109e80-7886-11eb-8a5b-625a06e10601.png)
 
-I begin by importing the appropriate modules and reading the train.csv file. I chose to use the Z-score in order to indentify the outliers for the dataset. I determined that the threshold for the z-score is 3 and plotted the data using the values of z < 3. I plotted two graphs of Garage Area vs Sale Price with and displayed both of the graphs. The first graphs shows the plot with the outliers and the second graph shows the plot without the outlier values.
+I begin by importing the appropriate modules and reading the CC.csv file. Then, I checked the dataset for null values and output each column and the null value count. I then replaced all null values of those columns with the mean value. Next, I applied the KMeans method and set the number clusters to 3. Lastly, I plotted the graph for the Elbow Method and outputted the Silhouette score.
 
-Graph with outlier values.
+Elbow Method graph for Q1.
 
-![image](https://user-images.githubusercontent.com/72952948/108586236-b9dff580-7312-11eb-97ff-610cdb246fa8.png)
+![image](https://user-images.githubusercontent.com/72952948/109376077-97585a00-7887-11eb-9223-83a5db3be2df.png)
 
-Graph with outlier values deleted.
+Null value data and the Silhouette score for Q1.
 
-![image](https://user-images.githubusercontent.com/72952948/108586258-e0059580-7312-11eb-92b3-ab53d7aea7f9.png)
+![image](https://user-images.githubusercontent.com/72952948/109376100-c40c7180-7887-11eb-99ad-f30c98ff8208.png)
 
 # Question 2 Code.
 
-![image](https://user-images.githubusercontent.com/72952948/108586296-10e5ca80-7313-11eb-8d8b-7b3a8057ea77.png)
+![image](https://user-images.githubusercontent.com/72952948/109376125-fd44e180-7887-11eb-80a6-bddb8c3f8664.png)
+![image](https://user-images.githubusercontent.com/72952948/109376139-18175600-7888-11eb-9057-f295ec137a34.png)
 
-I began by importing the appropriate modules and reading the data.csv file. Next, I converted the categorical data from the csv file into numerical data and I also removed the skewness by applying a logarithm onto the revenue and used test_split to split the data into 2 and used a test size of 0.2. With that, I calculated the R^2 score test data and the RMSE and plotted the scatter graph. 
+For Question 2, I began by importing the appropriate modules and reading the CC.csv file. I repeated most of the steps in question 1 but applied a scaling method in order to obtain a new Silhouette score that is lower than in Q1, due to the fact that the clusters are now closer to each other compared to Question 1.
 
-R^2 score and RMSE for Q2.
+Elbow Method graph for Q2
 
-![image](https://user-images.githubusercontent.com/72952948/108586427-1f80b180-7314-11eb-98e6-411d634d5f95.png)
+![image](https://user-images.githubusercontent.com/72952948/109376239-cfac6800-7888-11eb-81d5-0357fc88fc62.png)
 
-Linear Regression Model for Q2.
+Silhouette score for Q2
 
-![image](https://user-images.githubusercontent.com/72952948/108586451-4b9c3280-7314-11eb-8304-7b4d36975fdd.png)
+![image](https://user-images.githubusercontent.com/72952948/109376267-f9fe2580-7888-11eb-9406-8b18593ce695.png)
 
 # Question 3 Code.
 
-![image](https://user-images.githubusercontent.com/72952948/108586585-09bfbc00-7315-11eb-8db3-77f7e10ec09a.png)
+![image](https://user-images.githubusercontent.com/72952948/109376321-4ba6b000-7889-11eb-9093-3a6a688e53cf.png)
+![image](https://user-images.githubusercontent.com/72952948/109376333-611bda00-7889-11eb-959d-ee160582a4c2.png)
 
-For question 3, I repeated most of the steps from question 2, but changed to find the top 5 correlated features to revenue and plotted that scatter graph instead. Compared to question 2, the R^2 value is higher but the RMSE is lower, this results in a better prediction and a model that has improved fit.
+For Question 3, I repeated most of the steps from questions 1 and 2, but instead of using just KMeans, I applied PCA to decrease the number of columns and then used the KMeans algorithm on the PCA Result. I then calculated the new Silhouette score for Question 3 and it higher than the Silhouette score in Question 2. 
 
-R^2 score, RMSE and Top 5 correlated features to revenue for Q3
+Elbow Method graph for Q3
 
-![image](https://user-images.githubusercontent.com/72952948/108586735-efd2a900-7315-11eb-917a-191aa67b0d8e.png)
+![image](https://user-images.githubusercontent.com/72952948/109376476-45650380-788a-11eb-81e1-b9d30730a9ad.png)
 
-Linear Regression Model for Q3.
+Cluster graph for Q3
 
-![image](https://user-images.githubusercontent.com/72952948/108586757-0b3db400-7316-11eb-85bf-b08d4b5c1720.png)
+![image](https://user-images.githubusercontent.com/72952948/109376484-5b72c400-788a-11eb-93e5-cbee6039f8b8.png)
+
+Silhouette Score for Q3
+
+![image](https://user-images.githubusercontent.com/72952948/109376498-77766580-788a-11eb-9616-13ed457c611b.png)
+
 
 Video Link :https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=0c8677e3-b64b-4574-8fb2-acd50071f0d5
 
