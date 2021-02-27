@@ -57,5 +57,8 @@ Silhouette Score for Q3
 ![image](https://user-images.githubusercontent.com/72952948/109376498-77766580-788a-11eb-9616-13ed457c611b.png)
 
 
-Video Link :https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=0c8677e3-b64b-4574-8fb2-acd50071f0d5
+Video Link :https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7f29b9df-8d1d-46d0-b434-acdc005ba063
 
+# Conclusion
+
+This week I was able to learn about clustering and also different methods to manipulate the Silhouette score of a certain dataset that functions as the accuracy. By completing the three questions I was able to deduce that using the KMeans algorithm alone is not as good as using the KMeans algorithm along with the PCA.
