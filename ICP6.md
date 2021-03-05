@@ -1,4 +1,4 @@
-# ICP6
+
 
 In Class Programming for Clustering using KMeans and Dimension reduction using PCA.
 
